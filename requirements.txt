@@ -1,0 +1,29 @@
+fastapi==0.115.0
+uvicorn==0.30.0
+python-multipart==0.0.9
+
+# Modern LangChain stack (recommended)
+langchain
+langchain-groq
+langchain-community
+langgraph
+langchain-text-splitters
+
+# Integrations
+tavily-python==0.5.0
+langchain-openai
+# langchain-google-genai   # uncomment if you need Google Gemini
+
+# Document processing
+PyMuPDF==1.24.0
+python-docx==1.1.0
+
+# Embeddings & Vector DB
+sentence-transformers==3.0.0
+faiss-cpu==1.8.0
+
+# Others
+pydantic>=2.9.0
+pydantic-settings==2.4.0
+python-dotenv==1.0.0
+numpy==1.26.4
